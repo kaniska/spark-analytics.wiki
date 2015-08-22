@@ -1,4 +1,4 @@
-1. 1. Create Index for testing Spark and MR API :
+1. Create Index for testing Spark and MR API :
 
 curl -X POST http://es-cluster.com/marketing/revenue/1 -d '
 {

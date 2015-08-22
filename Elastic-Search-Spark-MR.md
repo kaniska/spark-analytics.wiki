@@ -1,4 +1,4 @@
-1. Create Index for testing Spark and MR API :
+Create Index for testing Spark and MR API :
 
 curl -X POST http://es-cluster.com/marketing/revenue/1 -d '
 {
@@ -27,7 +27,8 @@ curl -X POST http://es-cluster.com/marketing/revenue/1 -d '
    }
 }
 '
-2. Import data into Elastic Search using Hadoop Map-Reduce API
+
+Import data into Elastic Search using Hadoop Map-Reduce API
 > JobDataImporterClient.java
 
 sample data can also be added to ES as follows :
@@ -45,7 +46,7 @@ $ curl -XPUT 'http://es-cluster.com/marketing/revenue/2' -d '{
     "businesstype" : "hardware"
 }'
 
-3. Read data from Elastic Search using Hadoop Map-Reduce API
+Read data from Elastic Search using Hadoop Map-Reduce API
 > HadoopJobDataReader.java
 
 Note : specify a non-existent final target output folder : 
@@ -56,8 +57,7 @@ Result : following is sample transaction output of MR
 (ABC Corp,10000)
 (XYZ Corp,20000)
 
-		
-4. Read data from Elastic Search using SPARK API (in memory computation)
+Read data from Elastic Search using SPARK API (in memory computation)
 > SparkJobDataReader.java
 
 Note : specify a non-existent final target output folder and es host 
